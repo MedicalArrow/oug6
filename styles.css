@@ -74,7 +74,7 @@
 .hero-visual{isolation:isolate;overflow:visible}
 .hero-stat-main{width:210px;height:210px}
 .hero-stat-main strong{font-size:48px;letter-spacing:0}
-.hero-logos{top:12%;left:50%;right:auto;display:block;width:0;height:0;z-index:5}
+.hero-logos{top:12%;left:50%;right:auto;display:block;width:0;height:0;z-index:2}
 .hero-logos .logo-tile,.hero-logos .logo-tile-dean{position:absolute;top:0;left:0;width:56px;height:54px;padding:2px;transform:translate(-50%,-50%);animation:logoOrbitSmall 10s linear infinite}
 .hero-logos .logo-tile-dean{animation-delay:-5s}
 .hero-logos .logo-tile img{max-width:48px;max-height:46px}
@@ -102,7 +102,7 @@
 .journey-step p{line-height:1.9}
 .closing-inner>div{max-width:800px}
 .closing-inner p{max-width:720px;line-height:2;font-size:15px}
-.portrait-frame img{object-position:center center!important;transform:none!important}
+.portrait-frame img{object-position:center 8%!important;transform:none!important}
 @media(max-width:950px){.difference-grid{gap:18px 6%;padding-inline:5%}.difference-card{padding:22px}.orbit-stat{width:108px}.trust-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.trust-label{display:none}}
 @media(max-width:700px){.trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-stat-main{width:164px;height:164px}.hero-stat-main strong{font-size:37px}.hero-logos{top:9%}
 @keyframes logoOrbitSmall{0%{transform:translate(-50%,-50%) translate(0,-33px)}25%{transform:translate(-50%,-50%) translate(33px,0)}50%{transform:translate(-50%,-50%) translate(0,33px)}75%{transform:translate(-50%,-50%) translate(-33px,0)}100%{transform:translate(-50%,-50%) translate(0,-33px)}}
@@ -112,6 +112,6 @@
 .difference-card,.difference-old,.difference-new,.difference-ideas{grid-column:auto;grid-row:auto;width:100%;min-height:unset;align-self:auto;padding:22px}
 .difference-card h3{font-size:19px;margin:12px 0 8px}.difference-card p{line-height:1.9}
 .journey-step{border:1px solid #ffffff18}
-.portrait-frame img{object-position:center center!important;transform:none!important}}
+.portrait-frame img{object-position:center 8%!important;transform:none!important}}
 @media(prefers-reduced-motion:reduce){.hero-logos .logo-tile,.orbit-stat,.hero-stat-main:before,.hero-stat-main:after{animation:none}.difference-card:hover{transform:none}}
 
