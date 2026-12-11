@@ -28,3 +28,43 @@
 @media(max-width:700px){.portrait-column{justify-self:center;align-self:center;width:100%;min-height:400px}.portrait-frame{width:min(300px,76%);height:370px;margin-inline:auto}.portrait-frame img{object-position:center 26%;transform:scale(1.05)}}
 
 
+
+/* Athar refinement: restrained motion, clearer hierarchy, and accessible spacing */
+.profile-header .brand-mark{font-size:27px;letter-spacing:-1px}
+.profile-header .brand-caption{font-size:12px}
+.hero-visual{isolation:isolate}
+.hero-stat-main{position:relative;overflow:hidden;color:#fff;background:radial-gradient(circle at 31% 25%,#b7e6d3 0,#32806c 23%,#14533f 58%,#0c382c 100%);box-shadow:0 0 0 12px #ffffff12,0 0 0 28px #ffffff08,0 20px 48px #071e1970}
+.hero-stat-main:before,.hero-stat-main:after{content:"";position:absolute;inset:9%;border:1px solid #e6fff17a;border-radius:50%;pointer-events:none}
+.hero-stat-main:before{transform:scaleX(.48);box-shadow:0 0 0 1px #ffffff08}
+.hero-stat-main:after{inset:22% 5%;border-inline:0;opacity:.72}
+.hero-stat-main>*{position:relative;z-index:1}
+.hero-stat-main .stat-overline,.hero-stat-main small{color:#e1f0e9}
+.hero-stat-main strong{text-shadow:0 3px 14px #082c25a6}
+.hero-logos{top:50%;left:50%;right:auto;display:block;width:0;height:0;z-index:4}
+.hero-logos .logo-tile{position:absolute;top:0;left:0;width:74px;height:70px;transform:translate(-50%,-50%);animation:logoOrbit 12s linear infinite}
+.hero-logos .logo-tile-dean{width:82px;height:76px;animation-delay:-6s}
+.hero-logos .logo-tile img{max-width:64px;max-height:62px;filter:drop-shadow(0 4px 12px #06170d66)}
+@keyframes logoOrbit{0%{transform:translate(-50%,-50%) translate(0,-146px)}25%{transform:translate(-50%,-50%) translate(146px,0)}50%{transform:translate(-50%,-50%) translate(0,146px)}75%{transform:translate(-50%,-50%) translate(-146px,0)}100%{transform:translate(-50%,-50%) translate(0,-146px)}}
+.floating-stat{animation:statFloat 4.8s ease-in-out infinite;transition:transform .28s ease,box-shadow .28s ease}
+.stat-four{animation-delay:-2.4s}
+.floating-stat:hover{transform:translateY(-8px) scale(1.04);box-shadow:0 16px 32px #071e1933;animation-play-state:paused}
+@keyframes statFloat{0%,100%{translate:0 0}50%{translate:0 -9px}}
+.journey-step{transition:transform .32s cubic-bezier(.2,.75,.25,1),box-shadow .32s ease,border-color .32s ease;cursor:default}
+.journey-step:hover{transform:translateY(-9px);box-shadow:0 18px 40px #061d172c;border-color:#c9a458}
+.journey-step:hover .step-node{transform:scale(1.12);transition:transform .28s ease}
+.committee-list{display:grid;gap:12px}
+.committee-list>div{display:grid;grid-template-columns:42px minmax(150px,.85fr) 1.5fr;align-items:center;gap:14px;padding:16px 18px;background:#fff;border:1px solid #102c2314;border-radius:14px;box-shadow:0 5px 18px #102c2309;line-height:1.7;transition:transform .25s ease,box-shadow .25s ease}
+.committee-list>div:hover{transform:translateY(-3px);box-shadow:0 12px 28px #102c2317}
+.committee-list>div>span{font:700 12px/1.5 Segoe UI,sans-serif;color:#9b7837}
+.committee-list>div strong{font-size:15px;line-height:1.65;color:var(--green)}
+.committee-list>div small{font-size:12px;line-height:1.9;color:var(--muted)}
+.governance-layout>div:first-child p{line-height:2;max-width:430px;margin-top:16px}
+.profile-footer-cta{margin-top:0}
+@media(max-width:700px){.hero-logos .logo-tile{width:62px;height:60px}.hero-logos .logo-tile-dean{width:66px;height:64px}@keyframes logoOrbit{0%{transform:translate(-50%,-50%) translate(0,-112px)}25%{transform:translate(-50%,-50%) translate(112px,0)}50%{transform:translate(-50%,-50%) translate(0,112px)}75%{transform:translate(-50%,-50%) translate(-112px,0)}100%{transform:translate(-50%,-50%) translate(0,-112px)}}.committee-list>div{grid-template-columns:30px 1fr;gap:7px 11px;padding:14px}.committee-list>div small{grid-column:2}.hero-stat-main{box-shadow:0 0 0 9px #ffffff12,0 0 0 20px #ffffff08,0 14px 34px #071e1970}}
+@media(prefers-reduced-motion:reduce){.hero-logos .logo-tile,.floating-stat{animation:none}.journey-step,.committee-list>div{transition:none}.journey-step:hover,.committee-list>div:hover{transform:none}}
+@keyframes globeTurn{0%{transform:scaleX(.48) rotate(0deg)}100%{transform:scaleX(.48) rotate(360deg)}}
+@keyframes globeTurnReverse{0%{transform:rotateX(66deg) rotate(0deg)}100%{transform:rotateX(66deg) rotate(-360deg)}}
+.hero-stat-main:before{animation:globeTurn 16s linear infinite}
+.hero-stat-main:after{animation:globeTurnReverse 20s linear infinite}
+@media(prefers-reduced-motion:reduce){.hero-stat-main:before,.hero-stat-main:after{animation:none}}
+
