@@ -3,6 +3,8 @@
 موقع عربي من صفحتين: صفحة تعريف نايف أحمد الشهري وصفحة تفاصيل مبادرة أثَر. التصميم والتفاعلات متجاوبة مع الهاتف، ولا تعتمد على خطوط أو ملفات خارجية.
 
 ## النشر
+الموقع العام: https://sultan22alsolami.github.io/oug6/
+
 ارفع محتويات المستودع إلى الفرع `main`. سير عمل GitHub Actions في `.github/workflows/pages.yml` ينشر الموقع إلى GitHub Pages عند كل تحديث. إذا طلب GitHub تفعيل Pages للمستودع أول مرة، اختر **Settings → Pages → Build and deployment → GitHub Actions**.
 
 ## الملفات
