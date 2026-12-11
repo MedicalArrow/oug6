@@ -68,3 +68,50 @@
 .hero-stat-main:after{animation:globeTurnReverse 20s linear infinite}
 @media(prefers-reduced-motion:reduce){.hero-stat-main:before,.hero-stat-main:after{animation:none}}
 
+/* New orbit and journey composition */
+.trust-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.trust-label{display:none}
+.hero-visual{isolation:isolate;overflow:visible}
+.hero-stat-main{width:210px;height:210px}
+.hero-stat-main strong{font-size:48px;letter-spacing:0}
+.hero-logos{top:12%;left:50%;right:auto;display:block;width:0;height:0;z-index:5}
+.hero-logos .logo-tile,.hero-logos .logo-tile-dean{position:absolute;top:0;left:0;width:56px;height:54px;padding:2px;transform:translate(-50%,-50%);animation:logoOrbitSmall 10s linear infinite}
+.hero-logos .logo-tile-dean{animation-delay:-5s}
+.hero-logos .logo-tile img{max-width:48px;max-height:46px}
+@keyframes logoOrbitSmall{0%{transform:translate(-50%,-50%) translate(0,-44px)}25%{transform:translate(-50%,-50%) translate(44px,0)}50%{transform:translate(-50%,-50%) translate(0,44px)}75%{transform:translate(-50%,-50%) translate(-44px,0)}100%{transform:translate(-50%,-50%) translate(0,-44px)}}
+.orbit-stat{position:absolute;top:50%;left:50%;z-index:4;width:116px;min-height:62px;padding:9px 13px;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid #d9c995;background:linear-gradient(145deg,#fffdf6,#f0ebdc);color:var(--green);border-radius:16px;box-shadow:0 14px 32px #061e1840;animation:earthOrbit 20s linear infinite;white-space:nowrap}
+.orbit-stat strong{font:800 24px/1.1 Segoe UI,sans-serif;color:#9b7837}
+.orbit-stat span{font-size:11px;font-weight:700;line-height:1.35}
+.orbit-two{animation-delay:-5s}.orbit-three{animation-delay:-10s}.orbit-four{animation-delay:-15s}
+.orbit-four{flex-direction:column;gap:1px}.orbit-four strong{font-family:inherit;font-size:14px}
+@keyframes earthOrbit{0%{transform:translate(-50%,-50%) translate(0,-160px)}12.5%{transform:translate(-50%,-50%) translate(113px,-113px)}25%{transform:translate(-50%,-50%) translate(160px,0)}37.5%{transform:translate(-50%,-50%) translate(113px,113px)}50%{transform:translate(-50%,-50%) translate(0,160px)}62.5%{transform:translate(-50%,-50%) translate(-113px,113px)}75%{transform:translate(-50%,-50%) translate(-160px,0)}87.5%{transform:translate(-50%,-50%) translate(-113px,-113px)}100%{transform:translate(-50%,-50%) translate(0,-160px)}}
+.difference-grid{position:relative;isolation:isolate;min-height:520px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(195px,auto) minmax(200px,auto);gap:28px 8%;padding:38px 7% 8px}
+.difference-grid:before,.difference-grid:after{content:"";position:absolute;inset:0 3% 0;z-index:-2;clip-path:polygon(50% 0,100% 100%,0 100%);filter:drop-shadow(0 18px 24px #102c231f)}
+.difference-grid:before{background:linear-gradient(145deg,#c6a35d,#e8dfc9 49%,#718d79)}
+.difference-grid:after{inset:8px calc(3% + 8px) 8px;z-index:-1;background:linear-gradient(160deg,#fbfaf5,#eeeadf)}
+.difference-card{width:100%;height:100%;min-height:190px;border-radius:22px;background:linear-gradient(145deg,#fff,#f3f0e7);box-shadow:0 15px 35px #102c231c;transition:transform .42s cubic-bezier(.2,.75,.25,1),box-shadow .42s ease}
+.difference-card:hover{transform:translateY(-8px) scale(1.015);box-shadow:0 24px 45px #102c2330}
+.difference-old{grid-column:1/-1;grid-row:1;width:min(440px,75%);justify-self:center;align-self:center}
+.difference-new{grid-column:1;grid-row:2;background:linear-gradient(145deg,#174936,#0e3025);border-color:#c4a15c}
+.difference-ideas{display:block;grid-column:2;grid-row:2;align-self:stretch;margin:0;padding:28px;background:linear-gradient(145deg,#fffdf7,#eee7d6);border:1px solid #dfd5bd;overflow:visible}
+.difference-ideas p{color:var(--muted)}
+.journey-line{gap:15px}
+.journey-step{border-top:0;border-radius:16px;background:#ffffff0a;padding:22px 16px;line-height:1.8}
+.journey-step:before{display:none}
+.journey-highlight{background:#ffffff14;border:1px solid #c9a45866}
+.journey-step p{line-height:1.9}
+.closing-inner>div{max-width:800px}
+.closing-inner p{max-width:720px;line-height:2;font-size:15px}
+.portrait-frame img{object-position:center center!important;transform:none!important}
+@media(max-width:950px){.difference-grid{gap:18px 6%;padding-inline:5%}.difference-card{padding:22px}.orbit-stat{width:108px}.trust-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.trust-label{display:none}}
+@media(max-width:700px){.trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-stat-main{width:164px;height:164px}.hero-stat-main strong{font-size:37px}.hero-logos{top:9%}
+@keyframes logoOrbitSmall{0%{transform:translate(-50%,-50%) translate(0,-33px)}25%{transform:translate(-50%,-50%) translate(33px,0)}50%{transform:translate(-50%,-50%) translate(0,33px)}75%{transform:translate(-50%,-50%) translate(-33px,0)}100%{transform:translate(-50%,-50%) translate(0,-33px)}}
+.orbit-stat{width:98px;min-height:52px;padding:7px 8px;gap:5px;border-radius:13px}.orbit-stat strong{font-size:20px}.orbit-stat span{font-size:9px}.orbit-four strong{font-size:12px}@keyframes earthOrbit{0%{transform:translate(-50%,-50%) translate(0,-120px)}12.5%{transform:translate(-50%,-50%) translate(85px,-85px)}25%{transform:translate(-50%,-50%) translate(120px,0)}37.5%{transform:translate(-50%,-50%) translate(85px,85px)}50%{transform:translate(-50%,-50%) translate(0,120px)}62.5%{transform:translate(-50%,-50%) translate(-85px,85px)}75%{transform:translate(-50%,-50%) translate(-120px,0)}87.5%{transform:translate(-50%,-50%) translate(-85px,-85px)}100%{transform:translate(-50%,-50%) translate(0,-120px)}}
+.difference-grid{min-height:0;grid-template-columns:1fr;grid-template-rows:none;gap:14px;padding:0}
+.difference-grid:before,.difference-grid:after{display:none}
+.difference-card,.difference-old,.difference-new,.difference-ideas{grid-column:auto;grid-row:auto;width:100%;min-height:unset;align-self:auto;padding:22px}
+.difference-card h3{font-size:19px;margin:12px 0 8px}.difference-card p{line-height:1.9}
+.journey-step{border:1px solid #ffffff18}
+.portrait-frame img{object-position:center center!important;transform:none!important}}
+@media(prefers-reduced-motion:reduce){.hero-logos .logo-tile,.orbit-stat,.hero-stat-main:before,.hero-stat-main:after{animation:none}.difference-card:hover{transform:none}}
+
