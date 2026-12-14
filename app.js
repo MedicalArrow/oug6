@@ -59,6 +59,20 @@
     link.closest('details')?.removeAttribute('open');
   }));
 
+  document.querySelectorAll('.skill-card').forEach(card => {
+    const toggle = card.querySelector('.skill-toggle');
+    const detail = toggle ? document.getElementById(toggle.getAttribute('aria-controls')) : null;
+    if (!toggle || !detail) return;
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') !== 'true';
+      toggle.setAttribute('aria-expanded', String(expanded));
+      detail.hidden = !expanded;
+      card.classList.toggle('is-active', expanded);
+      const symbol = toggle.querySelector('span');
+      if (symbol) symbol.textContent = expanded ? '−' : '+';
+    });
+  });
+
   const motionSafe = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (motionSafe && 'IntersectionObserver' in window) {
     document.documentElement.classList.add('has-reveal');
