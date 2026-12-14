@@ -115,3 +115,46 @@
 .portrait-frame img{object-position:center 8%!important;transform:none!important}}
 @media(prefers-reduced-motion:reduce){.hero-logos .logo-tile,.orbit-stat,.hero-stat-main:before,.hero-stat-main:after{animation:none}.difference-card:hover{transform:none}}
 
+/* رحلة أثَر المتدرجة وعرض المهارات */
+.hero-logos{top:10px!important;left:50%!important;right:auto!important;display:flex!important;width:max-content!important;height:auto!important;gap:16px;transform:translateX(-50%);animation:none!important;z-index:6}
+.hero-logos .logo-tile,.hero-logos .logo-tile-dean{position:relative!important;inset:auto!important;width:76px;height:70px;padding:3px;transform:none!important;animation:none!important}
+.hero-logos .logo-tile-dean{width:84px}
+#journey .journey-line{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;margin-top:48px}
+#journey .journey-line:before{content:"";position:absolute;top:14px;right:5%;left:5%;height:2px;background:linear-gradient(90deg,#c7a75c 0%,#f1e5be 50%,#c7a75c 100%);opacity:.75}
+#journey .journey-step,#journey .journey-highlight{position:relative;min-height:250px;padding:48px 10px 10px;border:0!important;border-radius:0!important;background:transparent!important;text-align:center;line-height:1.8}
+#journey .journey-step:nth-child(even){padding-top:112px}
+#journey .journey-step:before{display:none}
+#journey .step-node{position:absolute;display:grid;place-items:center;top:0;right:50%;width:29px;height:29px;margin:0;transform:translateX(50%);border:1px solid var(--gold);border-radius:50%;background:#173d30;color:#f4e6bd;font:700 11px Segoe UI,sans-serif;box-shadow:0 0 0 5px #ffffff0d}
+#journey .step-week{display:block;min-height:35px;color:#dbc27e;font-size:10px;font-weight:700;line-height:1.5}
+#journey .journey-step h3{font-size:15px;line-height:1.6;margin:8px 0}
+#journey .journey-step p{font-size:11px;line-height:1.9;color:#c9d5cc;margin:0}
+#journey .journey-highlight .step-node{background:var(--gold);color:#173d30;box-shadow:0 0 0 6px #c9a45826}
+#journey .journey-highlight h3{color:#f2d98d}
+#journey .baseline-callout{border-inline-start:3px solid var(--gold)}
+.skill-card{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease;cursor:default}
+.skill-card:hover,.skill-card.is-active{transform:translateY(-5px);border-color:#bd9a50;box-shadow:0 15px 35px #102c2318}
+.skill-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:16px;padding:9px 11px;border:1px solid #e8dfc8;border-radius:10px;background:#faf8f1;color:var(--green);font:700 11px inherit;text-align:right;cursor:pointer;transition:background .2s ease,color .2s ease}
+.skill-toggle span{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#e9dfc5;color:#725b2e;font-size:15px}
+.skill-toggle:hover,.skill-card.is-active .skill-toggle{background:var(--green);color:#fff}
+.skill-toggle:hover span,.skill-card.is-active .skill-toggle span{background:#d9c58f;color:#173d30}
+.skill-detail[hidden]{display:none}
+.skill-detail:not([hidden]){margin:10px 0 0;padding:12px;border-radius:10px;background:#f3f0e6;color:#45584c;font-size:12px;line-height:1.9;animation:skillReveal .28s ease both}
+@keyframes skillReveal{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:950px){
+  #journey .journey-line{display:block;margin-top:38px;padding-right:42px}
+  #journey .journey-line:before{top:3px;bottom:16px;right:14px;left:auto;width:2px;height:auto;background:linear-gradient(180deg,#c7a75c,#f1e5be 55%,#c7a75c)}
+  #journey .journey-step,#journey .journey-step:nth-child(even),#journey .journey-highlight{min-height:0;padding:0 0 26px;text-align:right}
+  #journey .step-node{top:0;right:-42px;transform:none}
+  #journey .step-week{min-height:0}
+  #journey .journey-step h3{margin:5px 0}
+}
+@media(max-width:700px){
+  .hero-logos{top:5px!important;gap:9px}
+  .hero-logos .logo-tile,.hero-logos .logo-tile-dean{width:58px;height:54px}
+  .hero-logos .logo-tile-dean{width:64px}
+  #journey .journey-line{padding-right:38px}
+  #journey .step-node{right:-38px}
+}
+@media(prefers-reduced-motion:reduce){
+  .skill-card,.skill-toggle,.skill-detail:not([hidden]){animation:none!important;transition:none!important}
+}
