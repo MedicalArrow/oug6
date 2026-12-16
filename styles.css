@@ -116,7 +116,7 @@
 @media(prefers-reduced-motion:reduce){.hero-logos .logo-tile,.orbit-stat,.hero-stat-main:before,.hero-stat-main:after{animation:none}.difference-card:hover{transform:none}}
 
 /* رحلة أثَر المتدرجة وعرض المهارات */
-.hero-logos{top:10px!important;left:50%!important;right:auto!important;display:flex!important;width:max-content!important;height:auto!important;gap:16px;transform:translateX(-50%);animation:none!important;z-index:6}
+.hero-logos{top:-4px!important;left:50%!important;right:auto!important;display:flex!important;width:max-content!important;height:auto!important;gap:16px;transform:translateX(-50%);animation:none!important;z-index:6}
 .hero-logos .logo-tile,.hero-logos .logo-tile-dean{position:relative!important;inset:auto!important;width:76px;height:70px;padding:3px;transform:none!important;animation:none!important}
 .hero-logos .logo-tile-dean{width:84px}
 #journey .journey-line{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;margin-top:48px}
@@ -149,7 +149,7 @@
   #journey .journey-step h3{margin:5px 0}
 }
 @media(max-width:700px){
-  .hero-logos{top:5px!important;gap:9px}
+  .hero-logos{top:-6px!important;gap:9px}
   .hero-logos .logo-tile,.hero-logos .logo-tile-dean{width:58px;height:54px}
   .hero-logos .logo-tile-dean{width:64px}
   #journey .journey-line{padding-right:38px}
